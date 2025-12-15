@@ -1,0 +1,38 @@
+1. Scatter Plot
+
+Purpose: Show the relationship or correlation between two numeric variables.
+Use when: You want to see if one variable affects or relates to another.
+Example use case:
+
+Plotting height vs. weight to check correlation.
+
+Plotting hours studied vs. exam score.
+
+Key idea: Each point = one observation.
+Typical insight: Linear trend? Clusters? Outliers?
+
+2. Line Plot
+
+Purpose: Show trends or changes over time (continuous data).
+Use when: You want to visualize how something evolves or moves.
+Example use case:
+
+Stock prices over time
+
+Temperature over a week
+
+Key idea: X-axis usually represents time or continuous sequence, Y-axis = measured value.
+Typical insight: Rising/falling trend, fluctuations, seasonality.
+
+3. Histogram
+
+Purpose: Show the distribution (frequency) of a single numeric variable.
+Use when: You want to understand how your data is spread — normal, skewed, etc.
+Example use case:
+
+Age distribution in a population
+
+Exam score distribution
+
+Key idea: Data is grouped into bins, and bar height = how many values fall in that bin.
+Typical insight: Spread, center, shape, outliers.
